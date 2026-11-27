@@ -42,7 +42,9 @@ Setelah install, masuk dengan akun default:
 
 | Username | Password   |
 |----------|------------|
-| `admin`  | `admin123` |
+| `superadmin`  | `superadmin123` | 
+| `admin`  | `admin123` | 
+| `teknisi`   | `teknisi123`  | 
 
 > ⚠️ **Segera ganti password** dari menu profil setelah login pertama.
 >
@@ -56,21 +58,19 @@ Setelah install, masuk dengan akun default:
 ---
 
 ## ✨ Fitur
-
 ### 🧾 Billing & Pelanggan
-- **Manajemen Pelanggan** — PPPoE & Hotspot, data lengkap + upload foto **KTP**, titik lokasi di peta, info **ODC/ODP**.
+- **Manajemen Pelanggan** — PPPoE & Hotspot, data lengkap.
 - **Paket Internet** — paket PPPoE, Hotspot, atau keduanya, dengan harga & profil bandwidth.
-- **Invoice Otomatis** — generate tagihan bulanan, cetak invoice ber-**QR Code** (mendukung **A4** & **thermal 58mm**), status lunas/belum bayar.
+- **Invoice Otomatis** — generate tagihan bulanan, cetak invoice ber-**QR Code** (mendukung **A4**, **F4**/Legal & **thermal 58mm**), status lunas/belum bayar.
 - **Reminder & Auto-Suspend** — pengingat tagihan via WhatsApp sebelum jatuh tempo, dan suspend otomatis pelanggan menunggak (terjadwal cron).
 
 ### 📶 Integrasi Jaringan
-- **FreeRADIUS** — autentikasi PPPoE & Hotspot (radcheck/radacct).
+- **FreeRADIUS Model API with vpn** — autentikasi PPPoE & Hotspot (radcheck/radacct).
 - **MikroTik** — sinkronisasi user, profil, dan kontrol koneksi.
 - **Sesi Aktif** — pantau sesi PPPoE/Hotspot yang sedang online secara real-time.
 - **RADIUS / NAS** — kelola perangkat NAS & status koneksi.
 - **Peta Jaringan** — visualisasi pelanggan, ODC, dan ODP di peta.
-- **TR-069 ACS** — manajemen perangkat ONU/router, termasuk **cek sinyal optik (redaman)** dari jarak jauh.
-
+  
 ### 🎟️ Voucher & Reseller
 - **Voucher Hotspot** — generate massal, **Template Voucher** yang bisa dikustom (siap cetak).
 - **Sistem Reseller** — dashboard reseller terpisah, kelola pelanggan & voucher sendiri, **topup saldo**, dan laporan reseller.
@@ -146,8 +146,8 @@ Atau langsung dari menu **Lainnya → (Self-Update)** di dashboard.
 
 Kontribusi selalu diterima! Silakan request fitur atau laporkan issue jika menemukan bug.
 
-✈️ **Telegram:** [t.me/rfhotspot](https://t.me/@rfhotspot)
-👥 **Group Diskusi (WhatsApp):** [Gabung di sini](https://chat.whatsapp.com/FWabl0tqwDyCbvDiNuVOTq?s=sh&p=a&mlu=4&amv=3)
+✈️ **Telegram:** [t.me/rfhotspot](https://t.me/)
+👥 **Group Diskusi (WhatsApp):** [Gabung di sini](https://chat.whatsapp.com/)
 
 ---
 
@@ -159,7 +159,7 @@ Kalau aplikasi ini bermanfaat dan ingin berbagi uang kopi:
 
 💙 **DANA:** scan QR di bawah ini
 
-<img src="assets/dana-qr.png" alt="QR DANA — Traktir Kopi" width="200">
+<img src="assets/" alt="QR DANA — Traktir Kopi" width="200">
 
 Terima kasih atas dukungannya! 🙏
 
